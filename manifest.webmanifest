@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "StandLite — браузерный шутер",
+  "short_name": "StandLite",
+  "description": "Шутер от первого лица с ботами, несколькими режимами и управлением для телефона.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#12151b",
+  "theme_color": "#12151b",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
